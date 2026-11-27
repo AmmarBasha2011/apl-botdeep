@@ -1,0 +1,20 @@
+{
+  "name": "botdeep",
+  "version": "1.0.0",
+  "title": "مكتبة botdeep للغة APL",
+  "description": "كلمات عربية للغة APL تلف telegram.constants, telegram.ext.filters, telegram.helpers.",
+  "entry": "botdeep_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "telegram.constants",
+    "telegram.ext.filters",
+    "telegram.helpers"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "botdeep"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-botdeep"
+}
