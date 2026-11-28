@@ -7,9 +7,7 @@
   "license": "PSF-2.0",
   "python": ">=3.9",
   "requires": [
-    "telegram.constants",
-    "telegram.ext.filters",
-    "telegram.helpers"
+    "python-telegram-bot"
   ],
   "keywords": [
     "apl",

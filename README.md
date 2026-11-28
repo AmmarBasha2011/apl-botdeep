@@ -19,7 +19,7 @@
 المكتبة بتلف حزمة Python اسمها telegram.constants، telegram.ext.filters، telegram.helpers، فلازم تكون متسطبة:
 
 ```
-pip install telegram.constants telegram.ext.filters telegram.helpers
+pip install python-telegram-bot
 ```
 
 ## الكلمات اللي بتضيفها
