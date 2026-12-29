@@ -1,3 +1,5 @@
+Last updated: 2026-11-28
+
 # مكتبة botdeep للغة APL
 
 كلمات عربية للغة APL تلف telegram.constants, telegram.ext.filters, telegram.helpers.
